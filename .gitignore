@@ -1,0 +1,50 @@
+# --- Build Artifacts ---
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+*.class
+
+# --- Log files ---
+*.log
+
+# --- Package objects ---
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# --- LSP / IDE ---
+.jdtls/
+.project
+.classpath
+.settings/
+.factorypath
+.idea/
+*.iml
+out/
+.vscode/
+bin
+
+# --- Neovim / Vim ---
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-v][a-z]
+[._]sw[a-p]
+*~
+*.un~
+Session.vim
+.netrwhist
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
